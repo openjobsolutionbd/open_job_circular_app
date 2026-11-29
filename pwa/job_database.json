@@ -1691,12 +1691,32 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-11-28"
+    },
+    "28713354df12": {
+      "id": "28713354df12",
+      "site": "প্রথম আলো",
+      "title": "ভালো চাকরি আর বিয়ের আশ্বাসে সাগরপথে নেওয়া হচ্ছিল মালয়েশিয়া, ৩১৭ জন উদ্ধার, আটক ৭",
+      "link": "https://www.prothomalo.com/bangladesh/district/ixc8pmwih7",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-11-29"
+    },
+    "1136b31b39a3": {
+      "id": "1136b31b39a3",
+      "site": "প্রথম আলো",
+      "title": "খুলনা কর আপিল অঞ্চলে চাকরি, ১০ জেলার আবেদনকারীদের সুযোগ",
+      "link": "https://www.prothomalo.com/chakri/employment/akqni6bw9y",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-11-29"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-11-28",
-    "new_count": 1,
+    "date": "2026-11-29",
+    "new_count": 2,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
