@@ -1725,8 +1725,8 @@
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-02",
-    "new_count": 1,
+    "date": "2026-12-03",
+    "new_count": 0,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
