@@ -1721,12 +1721,22 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-02"
+    },
+    "957ae415461d": {
+      "id": "957ae415461d",
+      "site": "techedu.gov.bd",
+      "title": "সরকারী কর্মচারী (আচরণ) বিধিমালা, ১৯৭৯ যথাযথভাবে প্রতিপালন সংক্রান্ত",
+      "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-techedu/2026/11/190adf4b-b578-428d-9ee5-08b1c61258d4.pdf",
+      "details": {},
+      "is_pdf": true,
+      "status": "new",
+      "first_seen": "2026-12-04"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-03",
-    "new_count": 0,
+    "date": "2026-12-04",
+    "new_count": 1,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
@@ -1754,7 +1764,7 @@
       },
       {
         "site": "rajshahi.gov.bd",
-        "error": "HTTPSConnectionPool(host='rajshahi.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "410 Client Error: Gone for url: https://rajshahi.gov.bd/pages/notices"
       },
       {
         "site": "bof.gov.bd",
