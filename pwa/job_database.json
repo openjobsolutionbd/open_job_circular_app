@@ -1841,11 +1841,21 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-10"
+    },
+    "c93b3c1dd183": {
+      "id": "c93b3c1dd183",
+      "site": "প্রথম আলো",
+      "title": "মেলায় সাক্ষাৎকারেই চাকরি ২ হাজার জনের, বেতন ২৫ থেকে ৬০ হাজার টাকা",
+      "link": "https://www.prothomalo.com/bangladesh/district/1xyu0r5z81",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-11"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "new_count": 1,
     "failed_sites": [
       {
