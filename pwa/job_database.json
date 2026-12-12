@@ -1851,11 +1851,21 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-11"
+    },
+    "20d3116c2088": {
+      "id": "20d3116c2088",
+      "site": "প্রথম আলো",
+      "title": "শিক্ষানবিশকাল শেষে বেতন ৪৫ হাজার টাকা, ইস্টার্ন ব্যাংকে চাকরির সুযোগ",
+      "link": "https://www.prothomalo.com/chakri/employment/unu3g8t0iy",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-12"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "new_count": 1,
     "failed_sites": [
       {
