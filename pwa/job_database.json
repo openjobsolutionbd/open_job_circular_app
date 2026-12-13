@@ -1861,11 +1861,21 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-12"
+    },
+    "9c8bab7176aa": {
+      "id": "9c8bab7176aa",
+      "site": "প্রথম আলো",
+      "title": "ব্র্যাক ব্যাংকে অফিসার পদে চাকরি, আবেদন করা যাবে ৩০ ডিসেম্বর পর্যন্ত",
+      "link": "https://www.prothomalo.com/chakri/mj2cg5hbgq",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-13"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "new_count": 1,
     "failed_sites": [
       {
