@@ -1871,12 +1871,32 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-13"
+    },
+    "c4d792220147": {
+      "id": "c4d792220147",
+      "site": "প্রথম আলো",
+      "title": "রেড ক্রিসেন্টে চাকরি, অনলাইনে আবেদন ২০ ডিসেম্বর পর্যন্ত",
+      "link": "https://www.prothomalo.com/chakri/employment/ybvnz9xeop",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-14"
+    },
+    "3aaec54649c6": {
+      "id": "3aaec54649c6",
+      "site": "প্রথম আলো",
+      "title": "বিআরডিবির চাকরির পরীক্ষার সময়সূচি প্রকাশ",
+      "link": "https://www.prothomalo.com/chakri/chakri-news/r1icwjuckd",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-14"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-13",
-    "new_count": 1,
+    "date": "2026-12-14",
+    "new_count": 2,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
