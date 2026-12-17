@@ -1891,12 +1891,22 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-14"
+    },
+    "19f7c43b10d8": {
+      "id": "19f7c43b10d8",
+      "site": "প্রথম আলো",
+      "title": "ধান গবেষণা ইনস্টিটিউটে ৪৫ জনের চাকরির সুযোগ, আবেদন শুরু ২০ ডিসেম্বর",
+      "link": "https://www.prothomalo.com/chakri/employment/nvsolw7tai",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-17"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-16",
-    "new_count": 0,
+    "date": "2026-12-17",
+    "new_count": 1,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
