@@ -1971,11 +1971,21 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-23"
+    },
+    "d005b609a6c5": {
+      "id": "d005b609a6c5",
+      "site": "প্রথম আলো",
+      "title": "প্রিমিয়ার ব্যাংকে অফিসার ও সিনিয়র অফিসার পদে চাকরি, আবেদন ১০ জানুয়ারি পর্যন্ত",
+      "link": "https://www.prothomalo.com/chakri/chakri-news/kyc5tlxxmw",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-24"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "new_count": 1,
     "failed_sites": [
       {
