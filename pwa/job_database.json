@@ -1985,8 +1985,8 @@
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-24",
-    "new_count": 1,
+    "date": "2026-12-25",
+    "new_count": 0,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
