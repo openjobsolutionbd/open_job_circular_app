@@ -1981,12 +1981,22 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2026-12-24"
+    },
+    "796a35084a6f": {
+      "id": "796a35084a6f",
+      "site": "techedu.gov.bd",
+      "title": "কলম্বো প্ল্যান সদস্য দেশসমূহের জন্য থাইল্যান্ডের Prince of Songkla University-এর ২০২৭ শিক্ষাবর্ষের পোস্টগ্রাজুয়েট স্কলারশিপ (মাস্টার্স ও পিএইচডি) সংক্রান্ত বিজ্ঞপ্তি প্রচার",
+      "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-techedu/2026/11/13219c24-4c92-4dac-85bb-aa451f2cde94.pdf",
+      "details": {},
+      "is_pdf": true,
+      "status": "new",
+      "first_seen": "2026-12-26"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-25",
-    "new_count": 0,
+    "date": "2026-12-26",
+    "new_count": 1,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
