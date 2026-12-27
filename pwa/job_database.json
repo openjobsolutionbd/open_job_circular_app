@@ -1991,12 +1991,42 @@
       "is_pdf": true,
       "status": "new",
       "first_seen": "2026-12-26"
+    },
+    "642c73cafd69": {
+      "id": "642c73cafd69",
+      "site": "প্রথম আলো",
+      "title": "কোস্ট ফাউন্ডেশনে এইচএসসি পাসে ঢাকার বাইরে চাকরি, স্থায়ী হলে বেতন ৩০ হাজার টাকা",
+      "link": "https://www.prothomalo.com/chakri/employment/jx6xuhx0et",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-27"
+    },
+    "67c9d250168d": {
+      "id": "67c9d250168d",
+      "site": "প্রথম আলো",
+      "title": "প্রেম, বিয়ে, চাকরির সমাধান খুঁজতে কেন এআই জ্যোতিষীর ওপর নির্ভর করছেন ভারতের তরুণেরা",
+      "link": "https://www.prothomalo.com/world/india/83rsu81yo0",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-27"
+    },
+    "8c63f31a4604": {
+      "id": "8c63f31a4604",
+      "site": "techedu.gov.bd",
+      "title": "সরকারি কর্মচারী (আচরণ) বিধিমালা, ১৯৭৯ যথাযথ প্রতিপালন।",
+      "link": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-techedu/2026/11/61e0aac5-bda1-4a5c-b121-d0358b4b1186.pdf",
+      "details": {},
+      "is_pdf": true,
+      "status": "new",
+      "first_seen": "2026-12-27"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-26",
-    "new_count": 1,
+    "date": "2026-12-27",
+    "new_count": 3,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
