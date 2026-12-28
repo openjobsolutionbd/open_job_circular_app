@@ -5,6 +5,7 @@
 # ==========================================================
 
 import re
+import unicodedata
 from datetime import datetime, timedelta, date, timezone
 
 DEADLINE_KEY = "আবেদনের শেষ তারিখ"
@@ -34,6 +35,7 @@ def parse_deadline(text):
     if not text:
         return None
 
+    text = unicodedata.normalize("NFC", text)
     ascii_text = text.translate(DIGIT_TRANSLATION)
 
     # প্যাটার্ন ১: সংখ্যা দিয়ে লেখা তারিখ

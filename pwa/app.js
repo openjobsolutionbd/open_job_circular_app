@@ -75,6 +75,20 @@ function renderHeader(loadFailed = false) {
 
 // ---------- তালিকা দেখানো ----------
 
+const BN_MONTHS = "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই আগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".normalize("NFC").split(" ");
+
+// শেষ তারিখের লেখা থেকে সাজানোর মান; বোঝা না গেলে তালিকার শেষে
+function deadlineValue(c) {
+  const text = String((c.details || {})["আবেদনের শেষ তারিখ"] || "")
+    .normalize("NFC")
+    .replace(/[০-৯]/g, (d) => "০১২৩৪৫৬৭৮৯".indexOf(d));
+  let m = text.match(/(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{2,4})/);
+  if (m) return Date.UTC(m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3]), m[2] - 1, m[1]);
+  m = text.match(/(\d{1,2})\s*([^\d,]+?)\s*,?\s*(\d{4})/);
+  const month = m ? BN_MONTHS.indexOf(m[2]) : -1;
+  return month < 0 ? Number.MAX_SAFE_INTEGER : Date.UTC(m[3], month, m[1]);
+}
+
 function getCircularsForTab(tab) {
   const all = Object.values(db.circulars || {});
   if (tab === "all") return all;
@@ -83,15 +97,7 @@ function getCircularsForTab(tab) {
 
 function render() {
   const main = document.getElementById("main-content");
-  const items = getCircularsForTab(activeTab).sort((a, b) => {
-    // যাদের শেষ তারিখ আছে, তারা আগে দেখাবে; না থাকলে তালিকার শেষে যাবে
-    const da = (a.details || {})["আবেদনের শেষ তারিখ"] || "";
-    const db_ = (b.details || {})["আবেদনের শেষ তারিখ"] || "";
-    if (!da && !db_) return 0;
-    if (!da) return 1;
-    if (!db_) return -1;
-    return da.localeCompare(db_);
-  });
+  const items = getCircularsForTab(activeTab).sort((a, b) => deadlineValue(a) - deadlineValue(b));
 
   if (items.length === 0) {
     main.innerHTML = `<div class="empty-state">এই তালিকায় এখনো কিছু নেই।</div>`;

@@ -49,8 +49,8 @@ def make_id(site, link):
 
 
 def load_db():
-    """ডাটাবেজ ফাইল থেকে তথ্য পড়ে। ফাইল না থাকলে বা নষ্ট হলে, খালি
-    একটা ডাটাবেজ দিয়ে শুরু করে (প্রোগ্রাম থেমে যায় না)।"""
+    """ডাটাবেজ ফাইল থেকে তথ্য পড়ে। ফাইল না থাকলে খালি
+    ডাটাবেজ দেয়; ফাইল নষ্ট হলে থেমে যায়।"""
     if not os.path.exists(DB_FILE):
         return copy.deepcopy(DEFAULT_DB)
 
@@ -58,8 +58,9 @@ def load_db():
         with open(DB_FILE, "r", encoding="utf-8") as f:
             data = json.load(f)
     except (json.JSONDecodeError, OSError) as e:
-        print(f"[সতর্কতা] ডাটাবেজ ফাইল পড়তে সমস্যা হয়েছে, নতুন করে শুরু করা হচ্ছে: {e}")
-        return copy.deepcopy(DEFAULT_DB)
+        # খালি ডাটাবেজ দিয়ে চালিয়ে গেলে save_db() আগের সব তথ্য মুছে দিত
+        print(f"[সমস্যা] ডাটাবেজ ফাইল পড়া যায়নি, কিছু না বদলে থামা হচ্ছে: {e}")
+        raise
 
     data.setdefault("circulars", {})
     data.setdefault("push_subscriptions", [])

@@ -23,6 +23,7 @@ import os
 import re
 import io
 import time
+import unicodedata
 import requests
 import xml.etree.ElementTree as ET
 from urllib.parse import urljoin
@@ -33,6 +34,7 @@ import pytesseract
 
 from job_db import load_db, save_db, make_id
 from date_utils import get_bd_today
+from tls_chain import get_with_missing_issuers
 
 # --- সেটিংস ---
 
@@ -60,7 +62,12 @@ def fetch_with_retry(url, timeout=45, max_retries=3, **kwargs):
     last_error = None
     for attempt in range(1, max_retries + 1):
         try:
-            return requests.get(url, timeout=timeout, **kwargs)
+            try:
+                return requests.get(url, timeout=timeout, **kwargs)
+            except requests.exceptions.SSLError as e:
+                if "CERTIFICATE_VERIFY_FAILED" not in str(e):
+                    raise
+                return get_with_missing_issuers(url, timeout=timeout, **kwargs)
         except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
             last_error = e
             if attempt < max_retries:
@@ -71,9 +78,10 @@ def fetch_with_retry(url, timeout=45, max_retries=3, **kwargs):
 
 
 def is_job_news(text):
-    text_to_check = text.lower()
+    # য়/ড়/ঢ় দুইভাবে টাইপ হয়; NFC করলে দুটো একই হয়
+    text_to_check = unicodedata.normalize("NFC", text).lower()
     for word in JOB_KEYWORDS:
-        if word.lower() in text_to_check:
+        if unicodedata.normalize("NFC", word).lower() in text_to_check:
             return True
     return False
 
@@ -133,6 +141,7 @@ BANGLA_CHAR = r"[\u0980-\u09FF]"
 def extract_job_details(pdf_text):
     """best effort - সবসময় নাও মিলতে পারে।"""
     details = {}
+    pdf_text = unicodedata.normalize("NFC", pdf_text)
 
     # প্যাটার্ন ১: সংখ্যা আগে, "পদ" পরে (যেমন "৫টি পদ")
     post_match = re.search(rf"({DIGIT_CLASS}+)\s*(?:টি)?\s*পদ(?!{BANGLA_CHAR})", pdf_text)

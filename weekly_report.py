@@ -64,8 +64,11 @@ def build_notification_payload(applied_count, still_pending):
         f"📋 এখনো বাকি (আগ্রহী): {len(still_pending)}টা",
     ]
 
-    if still_pending:
-        nearest = still_pending[0]["entry"]
+    today = get_bd_today()
+    upcoming = [i for i in still_pending if i["deadline"] is None or i["deadline"] >= today]
+
+    if upcoming:
+        nearest = upcoming[0]["entry"]
         deadline_text = (nearest.get("details") or {}).get(DEADLINE_KEY, "তারিখ অজানা")
         lines.append(f"সবচেয়ে কাছের সময়সীমা: {nearest.get('site', '')} — {deadline_text}")
 
