@@ -2021,36 +2021,106 @@
       "is_pdf": true,
       "status": "new",
       "first_seen": "2026-12-27"
+    },
+    "4da85d56423a": {
+      "id": "4da85d56423a",
+      "site": "প্রথম আলো",
+      "title": "চাকরিচ্যুত টেলিযোগাযোগ কর্মকর্তাকে পেট্রাপোলে দেখা গেল আওয়ামী লীগ নেতা–কর্মীদের সঙ্গে",
+      "link": "https://www.prothomalo.com/bangladesh/sgz91fatpr",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
+    },
+    "342c3f401ef2": {
+      "id": "342c3f401ef2",
+      "site": "প্রথম আলো",
+      "title": "৫২তম বিসিএসের বিজ্ঞপ্তি আজই, প্রশাসন ও পুলিশে ৭০০ কর্মকর্তা নিয়োগে আবেদন শুরু ১০ জানুয়ারি",
+      "link": "https://www.prothomalo.com/chakri/employment/aq0rfvi45t",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
+    },
+    "8aca9cfd0460": {
+      "id": "8aca9cfd0460",
+      "site": "প্রথম আলো",
+      "title": "বিনিয়োগ বাড়াতে সুদহার কমানোই কি যথেষ্ট",
+      "link": "https://www.prothomalo.com/opinion/column/ocihsu1gu3",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
+    },
+    "e60896f2b83f": {
+      "id": "e60896f2b83f",
+      "site": "প্রথম আলো",
+      "title": "ঢাকা দক্ষিণ সিটি করপোরেশনে দৈনিক মজুরি ভিত্তিতে নিয়োগ, পদ ১৮১০",
+      "link": "https://www.prothomalo.com/chakri/employment/jbtqo48415",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
+    },
+    "0e0419ff1b29": {
+      "id": "0e0419ff1b29",
+      "site": "প্রথম আলো",
+      "title": "বিশেষ বিসিএসে ৩০০ নম্বরে ৭০০ কর্মকর্তা নিয়োগ, বিষয়ভিত্তিক নম্বর বণ্টন দেখুন",
+      "link": "https://www.prothomalo.com/chakri/chakri-news/8qeio9p6uk",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
+    },
+    "5c1738511b45": {
+      "id": "5c1738511b45",
+      "site": "প্রথম আলো",
+      "title": "সৌরবিদ্যুতের প্যানেল, ইনভার্টার ও ব্যাটারি উৎপাদনে নতুন বিনিয়োগ, কোন কোন দেশি প্রতিষ্ঠান বানাচ্ছে",
+      "link": "https://www.prothomalo.com/business/industry/mh09nlus5d",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
+    },
+    "919bf2d42efa": {
+      "id": "919bf2d42efa",
+      "site": "প্রথম আলো",
+      "title": "৮ লাখ টাকা বিনিয়োগে ৩ বছরে ২ লাখ টাকা মুনাফা, ব্র্যাক ব্যাংকের বন্ডে এত আগ্রহ কেন",
+      "link": "https://www.prothomalo.com/business/personal-finance/cdnzy99d7a",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2026-12-29"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-28",
-    "new_count": 0,
+    "date": "2026-12-29",
+    "new_count": 7,
     "failed_sites": [
       {
         "site": "brdb.gov.bd",
-        "error": "HTTPSConnectionPool(host='brdb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "dmlc.gov.bd",
-        "error": "HTTPSConnectionPool(host='dmlc.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "bjri.gov.bd",
-        "error": "HTTPSConnectionPool(host='bjri.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "dwa.gov.bd",
-        "error": "HTTPSConnectionPool(host='dwa.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "cga.gov.bd",
-        "error": "HTTPSConnectionPool(host='cga.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "bgb.gov.bd",
-        "error": "HTTPSConnectionPool(host='bgb.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "rajshahi.gov.bd",
@@ -2058,19 +2128,19 @@
       },
       {
         "site": "bof.gov.bd",
-        "error": "HTTPSConnectionPool(host='bof.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "plancomm.gov.bd",
-        "error": "HTTPSConnectionPool(host='plancomm.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "bkkb.gov.bd",
-        "error": "HTTPSConnectionPool(host='bkkb.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       },
       {
         "site": "dnc.gov.bd",
-        "error": "HTTPSConnectionPool(host='dnc.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
+        "error": "('Error decoding PEM-encoded file',)"
       }
     ]
   }
