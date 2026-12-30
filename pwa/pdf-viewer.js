@@ -11,7 +11,10 @@ function initPdfViewer() {
   const titleBar = document.getElementById("detail-title-bar");
   const content = document.getElementById("detail-content");
 
+  let current = 0; // শেষ যে পিডিএফ খোলা হয়েছে; আগেরটার পাতা আর যোগ হবে না
+
   function closePanel() {
+    current++;
     panel.classList.add("hidden");
     content.innerHTML = "";
   }
@@ -45,6 +48,7 @@ function initPdfViewer() {
   }
 
   window.openPdfViewer = async function (entry) {
+    const mine = ++current;
     titleBar.textContent = entry.site || "বিস্তারিত";
     content.innerHTML = '<div class="detail-loading">পিডিএফ লোড হচ্ছে...</div>';
     panel.classList.remove("hidden");
@@ -61,7 +65,9 @@ function initPdfViewer() {
         "&secret=" +
         encodeURIComponent(APP_SECRET);
 
-      const pdf = await window.pdfjsLib.getDocument(proxyUrl).promise;
+      // isEvalSupported: false — এই pdf.js সংস্করণে ক্ষতিকর পিডিএফ কোড চালাতে পারত
+      const pdf = await window.pdfjsLib.getDocument({ url: proxyUrl, isEvalSupported: false }).promise;
+      if (mine !== current) return;
 
       content.innerHTML = "";
       const maxPages = Math.min(pdf.numPages, 10);
@@ -76,6 +82,7 @@ function initPdfViewer() {
         canvas.height = viewport.height;
 
         await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+        if (mine !== current) return;
         content.appendChild(canvas);
       }
 
@@ -89,6 +96,7 @@ function initPdfViewer() {
       addDownloadLink(entry);
     } catch (e) {
       console.error(e);
+      if (mine !== current) return;
       showError(entry);
     }
   };

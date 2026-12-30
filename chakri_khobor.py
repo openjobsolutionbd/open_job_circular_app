@@ -22,6 +22,7 @@
 import os
 import re
 import io
+import json
 import time
 import unicodedata
 import requests
@@ -54,6 +55,7 @@ FAILED_SITES = []
 # আগে পড়া পিডিএফ: ডাটাবেজে থাকা লিংক, আর পড়ে দেখা গেছে চাকরির নয় এমন লিংক
 KNOWN_LINKS = set()
 SKIPPED_PDFS = []
+SKIPPED_FILE = "skipped_pdfs.json"
 
 
 def fetch_with_retry(url, timeout=45, max_retries=3, **kwargs):
@@ -389,7 +391,9 @@ def save_daily_summary_file(new_items):
 if __name__ == "__main__":
     db = load_db()
     KNOWN_LINKS.update(c["link"] for c in db["circulars"].values())
-    SKIPPED_PDFS.extend(db.get("skipped_pdfs", []))
+    if os.path.exists(SKIPPED_FILE):
+        with open(SKIPPED_FILE, encoding="utf-8") as f:
+            SKIPPED_PDFS.extend(json.load(f))
 
     candidates = fetch_all_job_news()
     new_items = filter_new_circulars(candidates, db)
@@ -403,7 +407,8 @@ if __name__ == "__main__":
         "failed_sites": FAILED_SITES,
     }
 
-    db["skipped_pdfs"] = SKIPPED_PDFS[-5000:]
+    with open(SKIPPED_FILE, "w", encoding="utf-8") as f:
+        json.dump(SKIPPED_PDFS[-5000:], f, indent=0)
 
     save_daily_summary_file(new_items)
     save_db(db)

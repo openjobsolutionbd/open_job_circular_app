@@ -39,7 +39,14 @@ async function fetchRawFile(env, path) {
     throw new Error(`গিটহাব থেকে ফাইল আনা যায়নি (${res.status})`);
   }
   const fileData = await res.json();
-  return { text: base64ToUtf8(fileData.content), sha: fileData.sha };
+  let { content } = fileData;
+  // ১ মেগাবাইটের বড় ফাইলে contents API লেখা পাঠায় না, তাই blob থেকে আনা হয়
+  if (fileData.encoding === "none") {
+    const blob = await fetch(fileData.git_url, { headers: githubHeaders(env) });
+    if (!blob.ok) throw new Error(`গিটহাব থেকে ফাইল আনা যায়নি (${blob.status})`);
+    content = (await blob.json()).content;
+  }
+  return { text: base64ToUtf8(content), sha: fileData.sha };
 }
 
 /** গিটহাবে যেকোনো ফাইলের নতুন raw (কাঁচা) লেখা ফেরত লেখে (commit করে)। */
