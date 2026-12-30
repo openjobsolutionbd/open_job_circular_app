@@ -46,10 +46,13 @@ def get_with_missing_issuers(url, **kwargs):
         issuers = _decode(pem).get("caIssuers", ())
         if not issuers:
             break
-        response = requests.get(issuers[0], timeout=30)
-        response.raise_for_status()
-        pem = _first_cert(response.content)
-        info = _decode(pem)
+        try:
+            response = requests.get(issuers[0], timeout=30)
+            response.raise_for_status()
+            pem = _first_cert(response.content)
+            info = _decode(pem)
+        except (OSError, ValueError):
+            break  # e.g. a .p7c file higher up; what we already have is usually enough
         if info["issuer"] == info["subject"]:
             break  # a downloaded root is never trusted
         extra.append(pem)

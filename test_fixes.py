@@ -1,6 +1,7 @@
 # চালানো: python -m unittest test_fixes
 import http.server, os, ssl, subprocess, tempfile, threading, unittest
 from datetime import timedelta
+from unittest import mock
 
 import requests
 
@@ -8,6 +9,15 @@ import chakri_khobor, date_utils, job_db, tls_chain, weekly_report
 
 
 class TextTests(unittest.TestCase):
+    def test_a_pdf_is_downloaded_only_once(self):
+        page = mock.Mock(text='<table><tr><td>1</td><td>সভার নোটিশ</td><td><a href="/a.pdf">x</a></td></tr></table>')
+        with mock.patch.object(chakri_khobor, "fetch_with_retry", return_value=page), \
+                mock.patch.object(chakri_khobor, "extract_pdf_text", return_value="সভা") as read, \
+                mock.patch.object(chakri_khobor, "SKIPPED_PDFS", []):
+            chakri_khobor.fetch_from_gov_site("https://x.gov.bd")
+            chakri_khobor.fetch_from_gov_site("https://x.gov.bd")
+        self.assertEqual(read.call_count, 1)
+
     def test_both_spellings_of_bangla_ya(self):
         for ya in ("\u09df", "\u09af\u09bc"):
             self.assertTrue(chakri_khobor.is_job_news(f"ব্যাংকে নি{ya}োগ"))
@@ -57,7 +67,8 @@ class MissingIntermediateTests(unittest.TestCase):
             ssl_run("req", "-x509", *key, "-keyout", name + ".key", "-out", name + ".pem",
                     "-subj", "/CN=" + name, "-days", "2")
         for name, ca, ext in (
-            ("mid", "root", "basicConstraints=critical,CA:TRUE\nkeyUsage=keyCertSign"),
+            ("mid", "root", "basicConstraints=critical,CA:TRUE\nkeyUsage=keyCertSign\n"
+                            f"authorityInfoAccess=caIssuers;URI:http://127.0.0.1:{aia_port}/root.p7c"),
             ("leaf", "mid", "subjectAltName=DNS:localhost\n"
                             f"authorityInfoAccess=caIssuers;URI:http://127.0.0.1:{aia_port}/mid.der"),
         ):
@@ -67,6 +78,7 @@ class MissingIntermediateTests(unittest.TestCase):
             ssl_run("x509", "-req", "-in", name + ".csr", "-CA", ca + ".pem", "-CAkey", ca + ".key",
                     "-CAcreateserial", "-out", name + ".pem", "-days", "2", "-extfile", name + ".ext")
         ssl_run("x509", "-in", "mid.pem", "-outform", "DER", "-out", "mid.der")
+        ssl_run("crl2pkcs7", "-nocrl", "-certfile", "root.pem", "-outform", "DER", "-out", "root.p7c")
 
         server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Files)
         context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)

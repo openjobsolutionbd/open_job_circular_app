@@ -51,6 +51,10 @@ DEADLINE_KEY = "আবেদনের শেষ তারিখ"
 # কোন কোন সাইটে সমস্যা হলো, সেটা এখানে জমা হবে
 FAILED_SITES = []
 
+# আগে পড়া পিডিএফ: ডাটাবেজে থাকা লিংক, আর পড়ে দেখা গেছে চাকরির নয় এমন লিংক
+KNOWN_LINKS = set()
+SKIPPED_PDFS = []
+
 
 def fetch_with_retry(url, timeout=45, max_retries=3, **kwargs):
     """সাধারণ requests.get() এর বদলে এটা ব্যবহার করা হয় - বাংলাদেশ সরকারি
@@ -250,6 +254,8 @@ def fetch_from_gov_site(base_url):
             link = urljoin(notice_url, link_tag["href"]) if link_tag else notice_url
 
             is_pdf = link.lower().endswith(".pdf")
+            if is_pdf and (link in KNOWN_LINKS or link in SKIPPED_PDFS):
+                continue  # একই পিডিএফ প্রতিদিন আবার নামানো/OCR করা নয়
             pdf_text = ""
 
             matched = is_job_news(title)
@@ -257,6 +263,8 @@ def fetch_from_gov_site(base_url):
                 pdf_text = extract_pdf_text(link)
                 if pdf_text:
                     matched = is_job_news(pdf_text)
+                    if not matched:
+                        SKIPPED_PDFS.append(link)
 
             if matched:
                 if is_pdf and not pdf_text:
@@ -380,6 +388,8 @@ def save_daily_summary_file(new_items):
 # --- এখন আসল কাজটা চালানো হচ্ছে ---
 if __name__ == "__main__":
     db = load_db()
+    KNOWN_LINKS.update(c["link"] for c in db["circulars"].values())
+    SKIPPED_PDFS.extend(db.get("skipped_pdfs", []))
 
     candidates = fetch_all_job_news()
     new_items = filter_new_circulars(candidates, db)
@@ -392,6 +402,8 @@ if __name__ == "__main__":
         "new_count": len(new_items),
         "failed_sites": FAILED_SITES,
     }
+
+    db["skipped_pdfs"] = SKIPPED_PDFS[-5000:]
 
     save_daily_summary_file(new_items)
     save_db(db)
