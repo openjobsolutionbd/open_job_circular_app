@@ -1,0 +1,58 @@
+# আজকের নতুন চাকরির খবর (31-12-2026)
+
+- **[প্রথম আলো]** [গ্রামীণ ট্রাস্টে ৩০ জনের চাকরি, বেতন ৩৬,৩০০ থেকে ৫৫,৩০০ টাকা](https://www.prothomalo.com/chakri/employment/hjfmygy8dy)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[প্রথম আলো]** [চাকরি-ব্যবসার ফাঁকে চার তরুণের ফুলের বাগান](https://www.prothomalo.com/video/bangladesh/gek27cbo8i)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[প্রথম আলো]** [চাকরি-ব্যবসার ফাঁকে চার তরুণের ফুলের বাগান](https://www.prothomalo.com/video/bangladesh/amk9f4tvoq)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[প্রথম আলো]** [আনুষ্ঠানিক চাকরিতে মাসিক গড় আয় সাড়ে ২৭ হাজার, অনানুষ্ঠানিক চাকরিতে ১৬ হাজার টাকা](https://www.prothomalo.com/business/economics/8uhidxgc4h)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[dmlc.gov.bd]** [জনাব মোঃ আশরাফুল আলম (৯০৩০৯)-কে চাকরি হতে অব্যাহতি প্রদান](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dmlc/2026/11/531379d7-e2b2-49c6-b334-6e80f663a976.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[dmlc.gov.bd]** [০৭ জন কর্মচারীর চাকরি বহি প্রেরণ সংক্রান্ত](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dmlc/2026/11/d0fa7997-6345-48f7-a3f8-9fee8e15fa46.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[cga.gov.bd]** [চাকরি হতে অব্যাহতি প্রদান।](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-cga/2026/9/20cd10dc-a820-46c0-b1e8-9c03b17e418f.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[cga.gov.bd]** [সাময়িকভাবে নির্বাচিত প্রার্থীদের চাকরিতে যোগদানের নির্দেশাবলী।](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-cga/2026/8/26691891-7ea0-4b41-9bad-5dfce50dfefe.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[cga.gov.bd]** [হিসাব মহানিয়ন্ত্রক কার্যালয়ের অফিস সহায়ক পদে নিয়োগের চুড়ান্ত ফলাফল।](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-cga/2026/7/a0406bde-59c5-434e-99e2-02f87dc43020.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bgb.gov.bd]** [পরামর্শক ও ঠিকাদার প্রতিষ্ঠান তালিকাভূক্তিরকরণ বিজ্ঞপ্তি](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bgb/2026/11/3aff85ba-d7f0-41bb-b565-0e7bb2e0021d.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bgb.gov.bd]** [পুনঃ নিয়োগ বিজ্ঞপ্তি পোশাক সেলাই ঠিকাদার, সেক্টর সদর দপ্তর, ময়মনসিংহ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bgb/2026/11/dc43b6aa-35e3-4ba5-a866-9957cc6500fc.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [বাংলাদেশ সমরাস্ত্র কারখানার ৯ম গ্রেডের বিভিন্ন পদে নিয়োগের জন্য অপেক্ষমাণ তালিকা প্রকাশ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2026/10/ab87bb44-a6a8-4ddd-bc3a-334f563bbe00.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [বাংলাদেশ সমরাস্ত্র কারখানা (বিওএফ)-এর উপসহকারী প্রকৌশলী (গ্রেড-১০) পদে অপেক্ষমাণ তালিকা হতে সুপারিশ প্রদান](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2026/10/cb7c327f-60d9-41ae-a3ab-4481d80e2f52.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [বাংলাদেশ সমরাস্ত্র কারখানা (বিওএফ)-এর সাংগঠনিক কাঠামোভুক্ত ১০ম গ্রেডের উপসহকারী প্রকৌশলীর ১৩ (তেরো) টি অসামরিক শূন্যপদে সরাসরি নিয়োগের লক্ষ্যে মৌখিক পরীক্ষার স্থান ও সময়সূচি নির্ধারণ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2026/9/8efeaf98-c354-4bf5-99c3-b5dad1cb67fa.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [বাংলাদেশ সমরাস্ত্র কারখানা (বিওএফ) এর সাংগঠনিক কাঠামোভূক্ত ১০ম গ্রেডের উপসহকারী প্রকৌশলীর অসামরিক শূন্যপদে নিয়োগের নিমিত্তে অনুষ্ঠিত লিখিত পরীক্ষার ফলাফল](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2026/5/6248801b-94d7-4e98-a34a-45d2069cdcf8.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [প্রতিরক্ষা মন্ত্রণালয়ের আওতাধীন বাংলাদেশ সমরাস্ত্র কারখানা (বিওএফ)-এর ১০ম গ্রেডের কর্মচারীদের চূড়ান্ত গ্রেডেশন তালিকা](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2026/5/2a5a3042-890d-4605-b48a-3daac60b1afb.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [বাংলাদেশ সমরাস্ত্র কারখানা (বিওএফ) এর সহকারী প্রকৌশলী, সহকারী কেমিস্ট ও পার্সোনেল অফিসার/ স্টোর অফিসার/ আবাসিক অফিসার/ ক্রয় অফিসার/ বাজেট অফিসার পদে নিয়োগের ফলাফল প্রকাশ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2026/2/b9fa4797-ac3f-4f70-9ff2-35733a8032f8.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bof.gov.bd]** [বিওএফ এ সাংগঠনিক কাঠামোভূক্ত ৯ম গ্রেডের সহকারী প্রকৌশলী এবং পার্সোনেল অফিসার/স্টোর অফিসার/আবাসিক অফিসার/ক্রয় অফিসার/বাজেট অফিসার এর শূন্যপদে সরাসরি নিয়োগের লক্ষ্যে MCQ পরীক্ষার ফলাফল](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bof/2024/12/9f3bd8a9db7748a480f9a3111afeab7a.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[plancomm.gov.bd]** [২০২৬-২৭ অর্থবছরের আরএডিপি প্রণয়নের নীতিমালা](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plancomm/2026/10/252c21e0-7f1f-4b5c-b37a-5308d0940ce4.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bkkb.gov.bd]** [বেসরকারি আইনজীবী নিয়োগ বিজ্ঞপ্তি](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkkb/2026/11/fcf51230-c2da-45e8-986c-0a061f16bab4.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bkkb.gov.bd]** [জনাব মোঃ আজিজুল হক, সহকারী কল্যাণ অফিসার, বাংলাদেশ কর্মচারী কল্যাণ বোর্ড, প্রধান কার্যালয় ঢাকা এর অবসর সংক্রান্ত অফিস আদেশ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkkb/2026/11/497fa413-7c59-4fb2-8181-94a87f06ab85.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bkkb.gov.bd]** [বাংলাদেশ কর্মচারী কল্যাণ বোর্ডের শূন্যপদে জনবল নিয়োগের লক্ষ্যে গাড়িচালক পদের প্রার্থীদের মৌখিক পরীক্ষার সময়সূচি](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkkb/2026/10/18c4cda1-9e7b-4a8e-b3aa-fa15e3607efa.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bkkb.gov.bd]** [বাংলাদেশ কর্মচারী কল্যাণ বোর্ডের গাড়িচালক পদে জনবল নিয়োগের নিমিত্ত মৌখিক পরীক্ষায় অংশগ্রহণের জন্য নির্বাচিত প্রার্তীদের তালিকা প্রকাশ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkkb/2026/10/b6d80968-01d6-461e-ac5d-517486ea953c.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[bkkb.gov.bd]** [বাংলাদেশ কর্মচারী কল্যাণ বোর্ডের শূন্যপদে জনবল নিয়োগের লক্ষ্যে কম্পিউটার অপারেটর, অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক এবং ডাটা এন্ট্রি/কন্ট্রোল অপারেটর পদের প্রার্থীদের মৌখিক পরীক্ষায় সময়সূচি](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkkb/2026/9/2e3a1f6d-4f30-45d3-82b5-e0f56a2b3043.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[dnc.gov.bd]** [(একই স্মারক ও তারিখে প্রতিস্থাপিত) আগামী ২৬-১২-২০২৬ তারিখে অনুষ্ঠেয় মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের সহকারী প্রসিকিউটর পদে কেন্দ্রে লিখিত পরীক্ষায় পরীক্ষার্থীদের ছবি ধারন ও সংরক্ষণের নিমিত্ত দায়িত্ব প্রদানের অফিস আদেশ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dnc/2026/11/d95bef2c-8280-4c58-a6f2-61c19848b715.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+- **[dnc.gov.bd]** [(একই স্মারক ও তারিখে প্রতিস্থাপিত) আগামী ২৬-১২-২০২৬ তারিখে অনুষ্ঠেয় মাদকদ্রব্য নিয়ন্ত্রণ অধিদপ্তরের সহকারী প্রসিকিউটর পদে লিখিত পরীক্ষার উত্তরপত্র মূল্যায়নে সহযোগী কর্মকর্তা/কর্মচারীদের দায়িত্ব প্রদানের অফিস আদেশ](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dnc/2026/11/f5afb3c2-cc12-406f-9d1e-35a06dd5ef30.pdf)
+  - ⚠️ শেষ তারিখ পাওয়া যায়নি
+
+## যে সাইটগুলোতে সমস্যা হয়েছে
+
+- **rajshahi.gov.bd** — কারণ: 410 Client Error: Gone for url: https://rajshahi.gov.bd/pages/notices
