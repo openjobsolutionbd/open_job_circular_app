@@ -2351,12 +2351,22 @@
       "is_pdf": true,
       "status": "new",
       "first_seen": "2026-12-31"
+    },
+    "829dd478454f": {
+      "id": "829dd478454f",
+      "site": "প্রথম আলো",
+      "title": "খেলাধুলায় বিনিয়োগ বাড়ুক",
+      "link": "https://www.prothomalo.com/sports/other-sports/5rh48zrv40",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2027-01-01"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2026-12-31",
-    "new_count": 26,
+    "date": "2027-01-01",
+    "new_count": 1,
     "failed_sites": [
       {
         "site": "rajshahi.gov.bd",
