@@ -2361,12 +2361,42 @@
       "is_pdf": false,
       "status": "new",
       "first_seen": "2027-01-01"
+    },
+    "1b7e17e3a780": {
+      "id": "1b7e17e3a780",
+      "site": "প্রথম আলো",
+      "title": "বিআরটিসিতে ইভি বাস ক্যাপ্টেন পদে চাকরি, পদ ১০০",
+      "link": "https://www.prothomalo.com/chakri/employment/xn7dpkwa0i",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2027-01-02"
+    },
+    "c05bf2d37e2f": {
+      "id": "c05bf2d37e2f",
+      "site": "প্রথম আলো",
+      "title": "আবার বিসিএসে সেই বিশেষ নিয়োগ!",
+      "link": "https://www.prothomalo.com/opinion/column/1rt4tmgmir",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2027-01-02"
+    },
+    "4a6a267a6c36": {
+      "id": "4a6a267a6c36",
+      "site": "প্রথম আলো",
+      "title": "বাংলাদেশ সেনাবাহিনীতে অফিসার ক্যাডেট পদে চাকরি",
+      "link": "https://www.prothomalo.com/chakri/chakri-news/rcd7rdv9om",
+      "details": {},
+      "is_pdf": false,
+      "status": "new",
+      "first_seen": "2027-01-02"
     }
   },
   "push_subscriptions": [],
   "last_run": {
-    "date": "2027-01-01",
-    "new_count": 1,
+    "date": "2027-01-02",
+    "new_count": 3,
     "failed_sites": [
       {
         "site": "rajshahi.gov.bd",
